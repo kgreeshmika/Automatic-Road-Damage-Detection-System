@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Database
+*.db
+
+# Uploaded files
+uploads/
+detected/
+media/uploads/
+media/detected/
+
+# Machine learning weights
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
